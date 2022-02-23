@@ -32,6 +32,8 @@ https://jmcdonald21.github.io/McDonald_AddressBook/
 ![workshot4 - 2](https://user-images.githubusercontent.com/57681338/155384946-24045e24-4a6f-493e-986d-1fa6918cb66c.JPG)
 
 # Section E: Commit History
+![commitHistory](https://user-images.githubusercontent.com/57681338/155398281-e1e0c85f-44ff-4330-bd20-0b3ce0bcefc7.JPG)
+![octotree](https://user-images.githubusercontent.com/57681338/155398286-19b4d410-652c-4d08-9bbf-d9f89cf3a33d.JPG)
 
 # Section F: Demonstrate Project
 
